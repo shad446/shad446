@@ -114,7 +114,7 @@ My goal is to turn technical knowledge into practical solutions, communicate fin
 **Technology stack:** Python, FastAPI, React, JavaScript, Three.js, React Three Fiber, GSAP, HTML, CSS.
 
 **Project repository:** [Explore OBSIDIAN on GitHub](https://github.com/shad446/Cybersecurity-Command-Center)
-
+**Online Preview:** https://effortless-melba-b61b62.netlify.app/
 **Status:** Active development — local backend and frontend running.
 
 *Note: Some dashboard modules are simulated prototypes. File scanning currently calculates SHA-256 hashes; it is not a malware detection engine.*
