@@ -97,18 +97,7 @@ My goal is to turn technical knowledge into practical solutions, communicate fin
   </a>
 </p>
 
----
-
-## Technical Skills
-
-<p>
-  <img src="https://img.shields.io/badge/Python-Learning%20%26%20Projects-17263D?style=flat-square&logo=python&logoColor=D6B56D" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-17263D?style=flat-square&logo=pandas&logoColor=D6B56D" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Streamlit-Interactive%20Dashboards-17263D?style=flat-square&logo=streamlit&logoColor=D6B56D" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-17263D?style=flat-square&logo=powerbi&logoColor=D6B56D" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Excel-Data%20Analysis-17263D?style=flat-square&logo=microsoftexcel&logoColor=D6B56D" alt="Excel"/>
-  <img src="https://img.shields.io/badge/GitHub-Version%20Control-17263D?style=flat-square&logo=github&logoColor=D6B56D" alt="GitHub"/>
-</p> ### 06 — OBSIDIAN | Cybersecurity Command Center
+### 06 — OBSIDIAN | Cybersecurity Command Center
 
 **Objective:** Build an interactive cybersecurity command center that combines a cinematic 3D interface with a Python-powered local security analysis engine.
 
@@ -129,6 +118,19 @@ My goal is to turn technical knowledge into practical solutions, communicate fin
 **Status:** Active development — local backend and frontend running.
 
 *Note: Some dashboard modules are simulated prototypes. File scanning currently calculates SHA-256 hashes; it is not a malware detection engine.*
+
+---
+
+## Technical Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Python-Learning%20%26%20Projects-17263D?style=flat-square&logo=python&logoColor=D6B56D" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-17263D?style=flat-square&logo=pandas&logoColor=D6B56D" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Streamlit-Interactive%20Dashboards-17263D?style=flat-square&logo=streamlit&logoColor=D6B56D" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-17263D?style=flat-square&logo=powerbi&logoColor=D6B56D" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Excel-Data%20Analysis-17263D?style=flat-square&logo=microsoftexcel&logoColor=D6B56D" alt="Excel"/>
+  <img src="https://img.shields.io/badge/GitHub-Version%20Control-17263D?style=flat-square&logo=github&logoColor=D6B56D" alt="GitHub"/>
+</p>
 
 
 **Analytical skills**
