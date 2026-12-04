@@ -160,4 +160,25 @@ I am expanding my technical knowledge into cybersecurity through structured lear
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101A2B,50:17263D,100:D6B56D&height=100&section=footer" width="100%" alt="Navy and gold footer"/>
-</p>
+</p>### 06 — OBSIDIAN | Cybersecurity Command Center
+
+**Objective:** Build an interactive cybersecurity command center that combines a cinematic 3D interface with a Python-powered local security analysis engine.
+
+**Project highlights**
+- Interactive 3D cybersecurity dashboard built with React and Three.js
+- Python FastAPI security engine
+- SHA-256 file integrity scanning
+- Rule-based security log analysis
+- Local system information and engine health monitoring
+- Browser-based AES-256-GCM encryption and decryption
+- Network monitoring and firewall interface prototypes
+- Modular security investigation interface
+
+**Technology stack:** Python, FastAPI, React, JavaScript, Three.js, React Three Fiber, GSAP, HTML, CSS.
+
+**Project repository:** [Explore OBSIDIAN on GitHub](https://github.com/shad446/Cybersecurity-Command-Center)
+
+**Status:** Active development — local backend and frontend running.
+
+*Note: Some dashboard modules are simulated prototypes. File scanning currently calculates SHA-256 hashes; it is not a malware detection engine.*
+
